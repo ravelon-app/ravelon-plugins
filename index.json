@@ -1,0 +1,595 @@
+{
+  "catalogVersion": 1,
+  "generatedAt": "2026-11-26T10:48:28Z",
+  "repository": "https://github.com/ravelon-app/ravelon-plugins",
+  "commit": "024a535bb6d08415afd79ff2baee01a65fe6cd16",
+  "plugins": [
+    {
+      "id": "app.ravelon.calagopus",
+      "name": "Calagopus",
+      "version": "1.0.0",
+      "description": "Game servers of Calagopus panels: console, files, backups and users.",
+      "author": "Ravelon",
+      "homepage": "https://github.com/ravelon-app/ravelon-plugins/tree/main/src/calagopus",
+      "engines": {
+        "ravelon": ">=0.16.0"
+      },
+      "level": "panel",
+      "capabilities": [
+        "browser:open",
+        "clipboard:write",
+        "editor:open",
+        "hosts:open",
+        "hosts:read",
+        "net:fetch",
+        "net:socket",
+        "palette:items",
+        "secrets",
+        "storage:own",
+        "workspace:open"
+      ],
+      "categories": [
+        "game-servers"
+      ],
+      "path": "plugins/app.ravelon.calagopus",
+      "fingerprint": "sha256:f3c0cd1896839eab39feda5aae6e43a33cc30f44fdfc86ffc4bd7be11dc94abe",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 882,
+          "sha256": "258a04a39a8c517169937647427bbdad40a3dcdcb0e84de74d3c5b43cdca40ae"
+        },
+        {
+          "path": "app.css",
+          "size": 9624,
+          "sha256": "edc83e1c9636339ace2daf967969b757f5cf50c1c2d5c8fa6d0ce7871557b06c"
+        },
+        {
+          "path": "app.js",
+          "size": 1029238,
+          "sha256": "e4eb28ead4490f977f9b61788367705055e59a2fe5ccadfb4eee3a543976c5b8"
+        },
+        {
+          "path": "locales/bg.json",
+          "size": 28226,
+          "sha256": "5bfd5310eb98b4428c08de266aed4a8309ab1b6b7697eba5d7008623d3cad776"
+        },
+        {
+          "path": "locales/bs.json",
+          "size": 20762,
+          "sha256": "e47d4309ea7d76090da579c448df319d521b8851d188af7e26bd262f8f75d1dd"
+        },
+        {
+          "path": "locales/ca.json",
+          "size": 21799,
+          "sha256": "808449d6e6ea975745412f4a57cc132cc34e2d427b61b771819d20f2f44be638"
+        },
+        {
+          "path": "locales/cs.json",
+          "size": 20940,
+          "sha256": "959f94efc1bd327a3ec306b004f02d2e096207bf0c517d784c9a253fed01fca1"
+        },
+        {
+          "path": "locales/cy.json",
+          "size": 21359,
+          "sha256": "d4280bc282d8fbd91bc59b9997f73f46c370a8fff5160b97cfc6ad3a4f96ab85"
+        },
+        {
+          "path": "locales/da.json",
+          "size": 20543,
+          "sha256": "1351d6f8f660a916b370f6f64346a91af3fed5b9801debff8e4677553f1ece22"
+        },
+        {
+          "path": "locales/de.json",
+          "size": 23059,
+          "sha256": "cff293cf043c901c482077f9a89cff506ed212d5a8ff49d51b59d95640e4c0e1"
+        },
+        {
+          "path": "locales/el.json",
+          "size": 30358,
+          "sha256": "cd56878b772c8e7b6645a81b06ff1cc243de39a6db069a0c13c19e1a14c5d960"
+        },
+        {
+          "path": "locales/en.json",
+          "size": 21045,
+          "sha256": "ab846dd8ac97467ef9750f1704a82a79bbd36138a48833f5a96bab5c8709da5b"
+        },
+        {
+          "path": "locales/es.json",
+          "size": 21547,
+          "sha256": "34291c8fd248b553ce95be81cee478ff434a46e695f7e28b730e996a3f9e8964"
+        },
+        {
+          "path": "locales/et.json",
+          "size": 20420,
+          "sha256": "8b8232d260f26f48fb1a3bfea79ef31d0ee18f79bfe301e85d4a073dd3f7a526"
+        },
+        {
+          "path": "locales/fi.json",
+          "size": 21359,
+          "sha256": "0a9a7ab3c1e62b22ef518e26f405796d4cbb9a71819de57a449a6d33bfddf75d"
+        },
+        {
+          "path": "locales/fr.json",
+          "size": 22238,
+          "sha256": "a926327165457d3803ce9766d69309ed88927ef4ebe04e499222c78f482bbd74"
+        },
+        {
+          "path": "locales/ga.json",
+          "size": 22429,
+          "sha256": "bd7146679fc95028077f6600e2f601ad29052dbec61afb122ff34995a9d10f04"
+        },
+        {
+          "path": "locales/hr.json",
+          "size": 21277,
+          "sha256": "c723846461603220423a1aca25adea011bf6c612a582a0a189a4131f21abc66a"
+        },
+        {
+          "path": "locales/hu.json",
+          "size": 22315,
+          "sha256": "ff883e6d25fabe642799e6e13b1e14013cf384368f3b7137934031dbfa28904d"
+        },
+        {
+          "path": "locales/is.json",
+          "size": 21425,
+          "sha256": "fc6447018b5ac2ccc16ee17d81e0f7140f6d24fc4e62fd39154937c2c77a965d"
+        },
+        {
+          "path": "locales/it.json",
+          "size": 21287,
+          "sha256": "ecfcad082e96860339889e73c4e2925f4c63e4b488ad16815b71ec5b05265d43"
+        },
+        {
+          "path": "locales/lb.json",
+          "size": 21594,
+          "sha256": "3a7c7f99ec66382566c4360bd537480b8c3ef9c184632645aae247d9fdeaba82"
+        },
+        {
+          "path": "locales/lt.json",
+          "size": 21451,
+          "sha256": "3c36166b7a4ca7b572d5669e992d33255a44f02cf8854ca336260d11b4fc9458"
+        },
+        {
+          "path": "locales/lv.json",
+          "size": 21256,
+          "sha256": "70a54b720cb894769e92eac5a54c3319f5fc127f44db7bea849e6f40c9054497"
+        },
+        {
+          "path": "locales/mk.json",
+          "size": 28325,
+          "sha256": "ae1cf71dcbbcc6fa03e59b0e5316cf4c292e03db2cc1741ed3d98877e5e7b346"
+        },
+        {
+          "path": "locales/mt.json",
+          "size": 21321,
+          "sha256": "d3034708be074753e592d9e27485b8cec15e147adfade2c10f84edef7cb8045b"
+        },
+        {
+          "path": "locales/nb.json",
+          "size": 20786,
+          "sha256": "00fcf9bac563f5976709f1a4ca1f3de26920cf69e63d0e53bc1e78619aa6eab4"
+        },
+        {
+          "path": "locales/nl.json",
+          "size": 21077,
+          "sha256": "c68fa317be4f9d3a32c5487f9283e8fa334b916e8a8a8224dcd31c613d29a8cc"
+        },
+        {
+          "path": "locales/pl.json",
+          "size": 21231,
+          "sha256": "9972ff84c70ca3e13b0be2afee820bce496e1c8b0a039bb772ca5c06b62832e0"
+        },
+        {
+          "path": "locales/pt.json",
+          "size": 21621,
+          "sha256": "cbf56f22a25f44e26fe7836da9d736a80e93d469e7cfe9e7dcd8f079f2047d4f"
+        },
+        {
+          "path": "locales/ro.json",
+          "size": 21545,
+          "sha256": "069bd9f5306eb1a5fcf29f423266c160e8006d43672c94f35ce3c58fe2ce9a07"
+        },
+        {
+          "path": "locales/ru.json",
+          "size": 28385,
+          "sha256": "1072c293f28a4f1f1bc9ecd96e715af2165b25724bb1db196dee9d6afcc43481"
+        },
+        {
+          "path": "locales/sk.json",
+          "size": 21142,
+          "sha256": "b83d3f3ee06930f9e2718441e038f2ec9dc3534cc78156e02be45f29ab12a668"
+        },
+        {
+          "path": "locales/sl.json",
+          "size": 21132,
+          "sha256": "2d662df6e62ebf627572cd634aeff1054001fdab2c486f20201c11a51314120d"
+        },
+        {
+          "path": "locales/sq.json",
+          "size": 21276,
+          "sha256": "d6967a62162a877ea6a6edf29336152d5592f2415c43df2525afca694679e935"
+        },
+        {
+          "path": "locales/sr.json",
+          "size": 27141,
+          "sha256": "1c8566767f0d037fc65a5647b4f2814a459db8d4d5f350d8a759976336516e44"
+        },
+        {
+          "path": "locales/sv.json",
+          "size": 20979,
+          "sha256": "2584acd9e9fa8dc43fe2c843b91cd724098023a369bf357b16168e734444eec4"
+        },
+        {
+          "path": "locales/tr.json",
+          "size": 21119,
+          "sha256": "f54a32ff2cd8a1e0e05ffeff17c45f511de44aa48a55515580d0aa8db86cd2af"
+        },
+        {
+          "path": "locales/uk.json",
+          "size": 28152,
+          "sha256": "d7f6dd5d5325db4c04a5adbdb71946fccda39c5c609dc391f7ce7bfaba1c3f65"
+        },
+        {
+          "path": "page.html",
+          "size": 641,
+          "sha256": "fa3f8274f0f3eb60fcee03598c259e721c2c382349c6fe75eb55cce5856defb6"
+        },
+        {
+          "path": "pane.html",
+          "size": 642,
+          "sha256": "3921e4cf10cbe6c2647e0cfafd41120ca1a867b32d9377e1a837bfd150a3a3c2"
+        },
+        {
+          "path": "panel.html",
+          "size": 645,
+          "sha256": "4437926f911d0eecde27d5878382d66d1a497ddb17ea935d24fefa76aa4ea15f"
+        },
+        {
+          "path": "ravelon-plugin.json",
+          "size": 1559,
+          "sha256": "57bfc2e700383fedcde00e1b32bb14287e11317413e8763dda57e5c04a7738aa"
+        }
+      ]
+    },
+    {
+      "id": "app.ravelon.checkmk",
+      "name": "Checkmk",
+      "version": "1.0.0",
+      "description": "Host, service and metric status from your Checkmk sites on its own page.",
+      "author": "Ravelon",
+      "homepage": "https://github.com/ravelon-app/ravelon-plugins/tree/main/src/checkmk",
+      "engines": {
+        "ravelon": ">=0.16.0"
+      },
+      "level": "panel",
+      "capabilities": [
+        "hosts:open",
+        "hosts:read",
+        "links:open",
+        "net:fetch",
+        "secrets",
+        "storage:own"
+      ],
+      "categories": [
+        "monitoring"
+      ],
+      "path": "plugins/app.ravelon.checkmk",
+      "fingerprint": "sha256:addedec66363bd04d272f4d36317743fdb3bd476bce5c8f5b994f030d3c6f9bb",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 628,
+          "sha256": "394c90ac988f8374cad304ddacfe10441bc8a9e09ed6358e09e2fdf7fd967423"
+        },
+        {
+          "path": "app.css",
+          "size": 9624,
+          "sha256": "edc83e1c9636339ace2daf967969b757f5cf50c1c2d5c8fa6d0ce7871557b06c"
+        },
+        {
+          "path": "app.js",
+          "size": 435463,
+          "sha256": "85a807d7e2276b4f032b59991f2da832ad48e3540c2f8fae935e1091520f516a"
+        },
+        {
+          "path": "locales/bg.json",
+          "size": 8321,
+          "sha256": "2b571479aab783e8e9b302540c76f83ce4e74ffa1be105d93db2a2d3c490b260"
+        },
+        {
+          "path": "locales/bs.json",
+          "size": 6224,
+          "sha256": "c1db7a5eb070ef4dd6628a255ef1e60a121794e0e50a085ef603a0f283756b07"
+        },
+        {
+          "path": "locales/ca.json",
+          "size": 6475,
+          "sha256": "59af040a8a537c3fa5f65bd5ed8db2758acff972a4fa256407b7b2c54c1e73b7"
+        },
+        {
+          "path": "locales/cs.json",
+          "size": 6401,
+          "sha256": "4b3893510d56a26ac3dc57fa6b22ad33c9787e9e3f17a65aaba86da95079e1c4"
+        },
+        {
+          "path": "locales/cy.json",
+          "size": 6473,
+          "sha256": "dc1869b051be4ed4c2d91eea7ad4e771561065342b2fbafb9888125d0ff05760"
+        },
+        {
+          "path": "locales/da.json",
+          "size": 6168,
+          "sha256": "60c2b51d3fd9b5df6348534ba88f2dcecc64ec9ea68940d9538fe4db2d1a2fd3"
+        },
+        {
+          "path": "locales/de.json",
+          "size": 7052,
+          "sha256": "9965f51a2c5174ac2cdca357dd99043c793380e12de3ac0b6462c6afc19ab2e3"
+        },
+        {
+          "path": "locales/el.json",
+          "size": 9038,
+          "sha256": "14f612d4cfc93cb311513ce427a85bbb393d3f7705e1ead0393ba401eae7ee79"
+        },
+        {
+          "path": "locales/en.json",
+          "size": 6492,
+          "sha256": "9462ab27bd7a4c9c3f64f1fa0916adafa9841ef80b5e98545bc8bdf17257efef"
+        },
+        {
+          "path": "locales/es.json",
+          "size": 6450,
+          "sha256": "d4de4bf5f69a94d157caa3df125c092ab22125e723585e89847c792da8daedde"
+        },
+        {
+          "path": "locales/et.json",
+          "size": 6173,
+          "sha256": "bd7312643b4fe08b3d432ef1598b9a1278247f7905cbef8f6f1f834d7f17f072"
+        },
+        {
+          "path": "locales/fi.json",
+          "size": 6361,
+          "sha256": "766bd9a761d3856ad0d3aea456af4e12af985fc3727e33319f00e5bc15aefd4a"
+        },
+        {
+          "path": "locales/fr.json",
+          "size": 6589,
+          "sha256": "152e6aee5b02ba6215ebf7b39a7132ed9524f8fc8c82e7cdef29284ae0021aa5"
+        },
+        {
+          "path": "locales/ga.json",
+          "size": 6895,
+          "sha256": "4d5552ac407fec22ce04e5aa25a6c14a24bd448f12f07e3c7010b7cb230c122c"
+        },
+        {
+          "path": "locales/hr.json",
+          "size": 6209,
+          "sha256": "ba567944854704d639748dfc07f689491f945613ce2ffe7b60fa391b84918226"
+        },
+        {
+          "path": "locales/hu.json",
+          "size": 6659,
+          "sha256": "9fa70ec82f04c379314815d0e5ed3b5315229e706df26aa2519c4dfa2fd4df6e"
+        },
+        {
+          "path": "locales/is.json",
+          "size": 6263,
+          "sha256": "9d961a0abd05ac27d87bcf2fd8e1349b0a64dfb536aca0d53a250793ce6d202c"
+        },
+        {
+          "path": "locales/it.json",
+          "size": 6358,
+          "sha256": "070b6ec07fd92d6f13f116b6bb2c1147296f15ac5be9d193465cb1b5e31071d1"
+        },
+        {
+          "path": "locales/lb.json",
+          "size": 6415,
+          "sha256": "59aa2dec9c642ce87b734ec405eaf008fa524a1022d22b1c0ebdebc27e4bee96"
+        },
+        {
+          "path": "locales/lt.json",
+          "size": 6513,
+          "sha256": "6fd641a369322d150d2ab1cc4a0753495160e8e2c198d319289c43c4397de7ec"
+        },
+        {
+          "path": "locales/lv.json",
+          "size": 6545,
+          "sha256": "0d08ef0dae55f219ca6bea25bd69a10b895cb49e64052f8e7216155fd712a297"
+        },
+        {
+          "path": "locales/mk.json",
+          "size": 8226,
+          "sha256": "d3da9a645f44da7be175972eb87d9dc3e31299c35fb47b0745be286ab60fdaea"
+        },
+        {
+          "path": "locales/mt.json",
+          "size": 6453,
+          "sha256": "ba1e5f4ed60c2f3a35d83eef21bea54dfd273e76e00b068d362030bfe0e02ff2"
+        },
+        {
+          "path": "locales/nb.json",
+          "size": 6186,
+          "sha256": "8035b974558e80875d41ecd97be56d52584e2c29dec6f6a9e74d86e54cae4871"
+        },
+        {
+          "path": "locales/nl.json",
+          "size": 6345,
+          "sha256": "0ce760365fe10d1733e49d24086f54e0e70a8b7e4c4925fae30dd8cd961fefc3"
+        },
+        {
+          "path": "locales/pl.json",
+          "size": 6354,
+          "sha256": "8e161781952cf15daccf1ba4354067e9869bc85f6c345cfdaf70f6e91563b552"
+        },
+        {
+          "path": "locales/pt.json",
+          "size": 6459,
+          "sha256": "af7472e02be171db3827c5a3f2c7c2df02ee6a05bd900aec7ff866df916c0660"
+        },
+        {
+          "path": "locales/ro.json",
+          "size": 6636,
+          "sha256": "6d9bb356b76df50058b274efc97882fa662197f02d8680c8920a737872fe8d88"
+        },
+        {
+          "path": "locales/ru.json",
+          "size": 8152,
+          "sha256": "28445f0f32b2e2b8b9bde8ccc86b4a5a2987e5532ad99684846d7a4202cffa1d"
+        },
+        {
+          "path": "locales/sk.json",
+          "size": 6461,
+          "sha256": "9d35ebefa22f0f0e8eb673c846757ebc53d0cf60294f8c7e4433f2f4e877f7be"
+        },
+        {
+          "path": "locales/sl.json",
+          "size": 6508,
+          "sha256": "252627913bdb7e36f12f6f8e475f67d26679f5d38fb8e78a71bc962b936e3752"
+        },
+        {
+          "path": "locales/sq.json",
+          "size": 6495,
+          "sha256": "8fc3b3bc885b4d180ad9123a3c225c30d1ebadce3fec723e9c33f6e32bca77e8"
+        },
+        {
+          "path": "locales/sr.json",
+          "size": 7910,
+          "sha256": "404b1114e4e6df034f66675110235bf6591923e16f8fb79b3aa49801a153e105"
+        },
+        {
+          "path": "locales/sv.json",
+          "size": 6276,
+          "sha256": "21dd774968625b936d0dd8cf258bde2b543de1cd5a31cc66404a69c0b328e05a"
+        },
+        {
+          "path": "locales/tr.json",
+          "size": 6388,
+          "sha256": "8947f5552622fdf9fb5d812b9c0dc5dc7704dd79365b9011328b98b533ccb64d"
+        },
+        {
+          "path": "locales/uk.json",
+          "size": 8163,
+          "sha256": "312bbf46adf643f88285abf6b50edf919f3e08f5bb0e573b4367236a503cca17"
+        },
+        {
+          "path": "page.html",
+          "size": 636,
+          "sha256": "bc26e333ae9a8bcbbf9b2db5bb220427b2f1949c56c5d3abb12cbbf6f7e15ffd"
+        },
+        {
+          "path": "ravelon-plugin.json",
+          "size": 1172,
+          "sha256": "7b4a5ee49337f28fbe9ca3dd751c5b1f748ec1001681efa6641163de9f199335"
+        }
+      ]
+    },
+    {
+      "id": "app.ravelon.hello",
+      "name": "Hello Ravelon",
+      "version": "1.1.0",
+      "description": "An example plugin with a theme, two commands, a page and a panel that use the bridge.",
+      "author": "Ravelon",
+      "homepage": "https://github.com/ravelon-app/ravelon-plugins/tree/main/plugins/app.ravelon.hello",
+      "engines": {
+        "ravelon": ">=0.16.0"
+      },
+      "level": "panel",
+      "capabilities": [
+        "commands:run",
+        "notifications:show",
+        "storage:own",
+        "workspace:read"
+      ],
+      "categories": [
+        "examples"
+      ],
+      "path": "plugins/app.ravelon.hello",
+      "fingerprint": "sha256:92a50075c7ba6c9e3d15d98770b49dc83a7f3766e2d9e18404667063229d3e50",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 815,
+          "sha256": "6bf21a696492b15088864e1ae7181b905ddcd39e8b3b9368d23b07dc4ea12fe2"
+        },
+        {
+          "path": "page.html",
+          "size": 1613,
+          "sha256": "017c5c3c62c176aae500a422f5b876f94120016e93b6da1b0eda5b58f7547ad5"
+        },
+        {
+          "path": "page.js",
+          "size": 3527,
+          "sha256": "fd366a8d36a47ce79b042e79d5a86d3f26fd4d3a84088d5e834a82667c132449"
+        },
+        {
+          "path": "panel/index.html",
+          "size": 1619,
+          "sha256": "8060e985c9c4252c243515d02478c9efb84a47430de00638c18ee6982e765120"
+        },
+        {
+          "path": "ravelon-plugin.json",
+          "size": 1671,
+          "sha256": "20050ed202aa2639eb5b0f627da0fe67ede853712a070c464a8197f5bf5d1273"
+        },
+        {
+          "path": "style.css",
+          "size": 1062,
+          "sha256": "cd6fa24e6ec973e98bafb60eda4eec0a3e32efa14354bd34640bed50f85278a8"
+        }
+      ]
+    },
+    {
+      "id": "app.ravelon.nyan-cat",
+      "name": "Nyan Cat",
+      "version": "1.0.0",
+      "description": "Original pixel-art Nyan Cat lounge with flavors, optional synth chiptune, rainbow themes and composer status.",
+      "author": "Ravelon",
+      "homepage": "https://github.com/ravelon-app/ravelon-plugins/tree/main/plugins/app.ravelon.nyan-cat",
+      "engines": {
+        "ravelon": ">=0.16.0"
+      },
+      "level": "panel",
+      "capabilities": [
+        "commands:run",
+        "composer:band",
+        "composer:status",
+        "notifications:show",
+        "storage:own",
+        "workspace:read"
+      ],
+      "categories": [
+        "fun",
+        "themes"
+      ],
+      "path": "plugins/app.ravelon.nyan-cat",
+      "fingerprint": "sha256:66cecce6cd84e26eb437f97a5d4e3985f0f7a6fdfe6c4b3e120c4ed7604988d6",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 3517,
+          "sha256": "e4c5f0d3cb70e80c92ca3bc8b1c6f94631f7221f183f45dd438f4cdf10ff8f30"
+        },
+        {
+          "path": "panel/app.js",
+          "size": 45983,
+          "sha256": "68a9843f5e8516fcadf64ac334013a61966fb4e306c19847a374ae421de2d440"
+        },
+        {
+          "path": "panel/index.html",
+          "size": 5473,
+          "sha256": "1370970c399f52da840ead617e78a3ac86a86dd615d9ef7ad1818e8566e6100e"
+        },
+        {
+          "path": "panel/styles.css",
+          "size": 7920,
+          "sha256": "6a7a145c2da3a5cdb6aa0f84ce51df4098de7b6caeaaa04ee58482984daf475f"
+        },
+        {
+          "path": "ravelon-plugin.json",
+          "size": 3763,
+          "sha256": "db824d274e359292d08f6ae9e9ca88708c279568e0cf6caaee48229246816853"
+        }
+      ]
+    }
+  ]
+}
