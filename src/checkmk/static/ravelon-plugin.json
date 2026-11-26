@@ -1,0 +1,67 @@
+{
+  "manifestVersion": 2,
+  "id": "app.ravelon.checkmk",
+  "name": "Checkmk",
+  "version": "1.0.0",
+  "description": "Host, service and metric status from your Checkmk sites on its own page.",
+  "author": "Ravelon",
+  "engines": {
+    "ravelon": ">=0.16.0"
+  },
+  "contributes": {
+    "pages": [
+      {
+        "id": "main",
+        "title": "Checkmk",
+        "icon": "activity",
+        "entry": "page.html"
+      }
+    ],
+    "locales": {
+      "default": "en",
+      "available": [
+        "bg",
+        "bs",
+        "ca",
+        "cs",
+        "cy",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "ga",
+        "hr",
+        "hu",
+        "is",
+        "it",
+        "lb",
+        "lt",
+        "lv",
+        "mk",
+        "mt",
+        "nb",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sq",
+        "sr",
+        "sv",
+        "tr",
+        "uk"
+      ]
+    }
+  },
+  "network": {
+    "hosts": [],
+    "userOrigins": true
+  },
+  "capabilities": ["hosts:open", "hosts:read", "links:open", "net:fetch", "secrets", "storage:own"]
+}
