@@ -1,0 +1,27 @@
+{
+  "name": "@ravelon/plugin-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Types, a typed bridge wrapper, i18n, a CSS kit and a dev mock bridge for Ravelon plugins.",
+  "types": "./ravelon.d.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./react": "./src/react.ts",
+    "./mock": "./src/mock.ts",
+    "./i18n": "./src/i18n.ts",
+    "./ravelon.css": "./ravelon.css",
+    "./ravelon": "./ravelon.d.ts",
+    "./early-capture.js": "./early-capture.js",
+    "./ui": "./src/ui.tsx"
+  },
+  "peerDependencies": {
+    "react": "^18.3.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}
