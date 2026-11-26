@@ -1,0 +1,93 @@
+{
+  "manifestVersion": 2,
+  "id": "app.ravelon.calagopus",
+  "name": "Calagopus",
+  "version": "1.0.0",
+  "description": "Game servers of Calagopus panels: console, files, backups and users.",
+  "author": "Ravelon",
+  "engines": {
+    "ravelon": ">=0.16.0"
+  },
+  "contributes": {
+    "pages": [
+      {
+        "id": "main",
+        "title": "Game servers",
+        "icon": "gamepad",
+        "entry": "page.html"
+      }
+    ],
+    "panes": [
+      {
+        "id": "server",
+        "title": "Game server",
+        "entry": "pane.html"
+      }
+    ],
+    "panels": [
+      {
+        "id": "servers",
+        "title": "Game servers",
+        "entry": "panel.html"
+      }
+    ],
+    "locales": {
+      "default": "en",
+      "available": [
+        "bg",
+        "bs",
+        "ca",
+        "cs",
+        "cy",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "ga",
+        "hr",
+        "hu",
+        "is",
+        "it",
+        "lb",
+        "lt",
+        "lv",
+        "mk",
+        "mt",
+        "nb",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sq",
+        "sr",
+        "sv",
+        "tr",
+        "uk"
+      ]
+    }
+  },
+  "network": {
+    "hosts": [],
+    "userOrigins": true
+  },
+  "capabilities": [
+    "browser:open",
+    "clipboard:write",
+    "editor:open",
+    "hosts:open",
+    "hosts:read",
+    "net:fetch",
+    "net:socket",
+    "palette:items",
+    "secrets",
+    "storage:own",
+    "workspace:open"
+  ]
+}

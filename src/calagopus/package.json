@@ -1,0 +1,19 @@
+{
+  "name": "@ravelon/plugin-calagopus",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "ravelonPlugin": {
+    "id": "app.ravelon.calagopus"
+  },
+  "scripts": {
+    "dev": "vite --config vite.config.mjs",
+    "build": "node ../../scripts/build.mjs calagopus"
+  },
+  "dependencies": {
+    "@ravelon/plugin-sdk": "*",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
