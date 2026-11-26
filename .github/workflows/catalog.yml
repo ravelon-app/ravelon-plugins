@@ -15,9 +15,32 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  publish:
+  # Builds with the npm dependencies and checks that plugins/ is exactly the
+  # build; no secret in this job.
+  verify:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install
+        run: npm ci --ignore-scripts
+      - name: Build and verify
+        run: npm run verify
+
+  # Signs and publishes. Runs no third-party code: the catalog and signing
+  # scripts use only Node's built-in modules, and nothing is installed here.
+  publish:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
     steps:
@@ -27,11 +50,6 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 24
-          cache: npm
-      - name: Install
-        run: npm ci --ignore-scripts
-      - name: Build and verify
-        run: npm run verify
       - name: Write the catalog
         run: node scripts/catalog.mjs --commit "$GITHUB_SHA" --out "$RUNNER_TEMP/catalog/index.json"
       - name: Sign

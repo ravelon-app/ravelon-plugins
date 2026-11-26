@@ -86,11 +86,15 @@ is never printed, written to a file or passed on the command line.
 1. A pull request changes a plugin (and its built output in `plugins/`).
    CI runs lint, typecheck, tests, build and verify; verify fails when
    `plugins/` differs from a fresh build or a manifest breaks a rule.
-2. Merging to `main` runs `.github/workflows/catalog.yml` (one run at a time):
-   build and verify again, `node scripts/catalog.mjs --commit <main sha>`,
-   `node scripts/sign.mjs` with the secret, `node scripts/sign.mjs --verify`
-   against `catalog-public-key.txt`, then a commit of `index.json` and
-   `index.json.minisig` to the branch `catalog`.
+2. Merging to `main` runs `.github/workflows/catalog.yml` (one run at a time).
+   Job `verify` installs the npm dependencies and builds and verifies again,
+   without the secret. Job `publish` installs nothing and runs only the
+   catalog and signing scripts, which use Node's built-in modules alone:
+   `node scripts/catalog.mjs --commit <main sha>`, `node scripts/sign.mjs`
+   with the secret, `node scripts/sign.mjs --verify` against
+   `catalog-public-key.txt`, then a commit of `index.json` and
+   `index.json.minisig` to the branch `catalog`. Keep those scripts free of
+   npm dependencies.
 3. Ravelon shows the new versions the next time someone opens
    Settings → Plugins → Browse or presses Refresh.
 
