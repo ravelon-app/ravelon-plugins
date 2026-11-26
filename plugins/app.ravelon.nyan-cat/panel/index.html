@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nyan Cat</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="lounge" id="lounge">
+      <header class="topbar">
+        <div class="title-block">
+          <h1 id="heading">Nyan Cat</h1>
+          <span class="badge" id="flavor-badge">Classic</span>
+        </div>
+        <label class="lang-picker">
+          <span class="sr-only" id="lang-label">Language</span>
+          <select id="lang-select" aria-label="Language">
+            <option value="auto" id="lang-auto">Auto</option>
+            <option value="en">English</option>
+            <option value="de">Deutsch</option>
+          </select>
+        </label>
+      </header>
+
+      <section class="stage-card" aria-label="Nyan Cat stage">
+        <div class="stage-frame">
+          <canvas
+            id="stage"
+            width="160"
+            height="96"
+            tabindex="0"
+            role="button"
+            aria-label="Nyan Cat pixel stage. Activate to boop the cat."
+          ></canvas>
+          <div class="stage-hud" aria-live="polite">
+            <span class="hud-pill" id="timer-pill">0.0s</span>
+            <span class="hud-pill hud-pill-muted" id="motion-pill" hidden>Reduced motion</span>
+          </div>
+        </div>
+        <p class="stage-caption" id="timer-caption">You have Nyaned for 0.0 seconds</p>
+      </section>
+
+      <section class="controls-bar" aria-label="Playback and sound">
+        <button type="button" class="btn primary" id="play-btn" aria-pressed="true">Pause</button>
+        <button type="button" class="btn" id="sound-btn" aria-pressed="false">Chiptune: Off</button>
+        <button type="button" class="btn" id="boop-btn">Boop</button>
+        <button type="button" class="btn" id="step-btn" hidden>Step pose</button>
+      </section>
+
+      <section class="card volume-row" id="volume-section" aria-label="Chiptune volume">
+        <div class="row-between">
+          <label class="label" for="volume-range" id="volume-label">Chiptune volume</label>
+          <span class="mono-val" id="volume-value">35%</span>
+        </div>
+        <input id="volume-range" type="range" min="0" max="100" step="5" value="35" />
+      </section>
+
+      <section class="card" aria-labelledby="flavor-heading">
+        <div class="row-between">
+          <h2 class="section-title" id="flavor-heading">Pick a flavor</h2>
+          <span class="hint" id="flavor-hint">Click the cat to boop</span>
+        </div>
+        <div class="flavor-grid" id="flavor-grid" role="radiogroup" aria-labelledby="flavor-heading"></div>
+      </section>
+
+      <section class="card" aria-labelledby="flight-heading">
+        <h2 class="section-title" id="flight-heading">Flight &amp; motion</h2>
+        <div class="setting-row">
+          <span class="label" id="speed-label">Speed</span>
+          <div class="segmented" id="speed-group" role="radiogroup" aria-labelledby="speed-label"></div>
+        </div>
+        <div class="setting-row">
+          <span class="label" id="motion-label">Motion</span>
+          <div class="segmented" id="motion-group" role="radiogroup" aria-labelledby="motion-label"></div>
+        </div>
+        <p class="note" id="motion-note"></p>
+      </section>
+
+      <section class="card" aria-labelledby="workspace-heading">
+        <div class="row-between">
+          <h2 class="section-title" id="workspace-heading">Ravelon surfaces</h2>
+          <span class="mono-val" id="crew-count">0 tabs</span>
+        </div>
+        <p class="note" id="crew-note">Checking open workspace tabs…</p>
+
+        <div class="toggle-row">
+          <div class="toggle-copy">
+            <span class="label" id="status-toggle-label">Agent composer status</span>
+            <span class="sublabel" id="status-toggle-desc">Show live Nyan flight time under the agent composer</span>
+          </div>
+          <button
+            type="button"
+            class="switch"
+            id="status-toggle"
+            role="switch"
+            aria-checked="false"
+            aria-labelledby="status-toggle-label"
+          >
+            <span class="switch-thumb"></span>
+          </button>
+        </div>
+
+        <div class="actions-row">
+          <button type="button" class="btn" id="band-btn" aria-pressed="false">Show break banner</button>
+          <button type="button" class="btn" id="cheer-btn">Celebrate</button>
+          <button type="button" class="btn ghost" id="agents-btn">Open Agents</button>
+        </div>
+      </section>
+
+      <footer class="card stats-card" aria-labelledby="stats-heading">
+        <div class="row-between">
+          <h2 class="section-title" id="stats-heading">Flight log</h2>
+          <button type="button" class="btn ghost compact" id="reset-btn">Reset</button>
+        </div>
+        <dl class="stats-grid">
+          <div>
+            <dt id="stat-best-label">Best flight</dt>
+            <dd class="mono-val" id="stat-best">0s</dd>
+          </div>
+          <div>
+            <dt id="stat-total-label">Total</dt>
+            <dd class="mono-val" id="stat-total">0s</dd>
+          </div>
+          <div>
+            <dt id="stat-boops-label">Boops</dt>
+            <dd class="mono-val" id="stat-boops">0</dd>
+          </div>
+        </dl>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,137 @@
+{
+  "manifestVersion": 1,
+  "id": "app.ravelon.nyan-cat",
+  "name": "Nyan Cat",
+  "version": "1.0.0",
+  "description": "Original pixel-art Nyan Cat lounge with flavors, optional synth chiptune, rainbow themes and composer status.",
+  "author": "Ravelon",
+  "engines": { "ravelon": ">=0.16.0" },
+  "contributes": {
+    "themes": [
+      {
+        "id": "nyan-space",
+        "name": "Nyan Space",
+        "scheme": "dark",
+        "colors": {
+          "bg": "#0b1633",
+          "bgPanel": "#101d40",
+          "bgElevated": "#162652",
+          "bgHover": "#1d3064",
+          "bgActive": "#243b78",
+          "line": "#253a6e",
+          "lineStrong": "#395494",
+          "fg": "#f5f7ff",
+          "fgMuted": "#c7d3f5",
+          "fgDim": "#9db0e0",
+          "accent": "#ff80cc",
+          "accentFg": "#1a0918",
+          "accentSoft": "#351b45",
+          "ok": "#6ce392",
+          "warn": "#ffd45c",
+          "err": "#ff7a8a",
+          "info": "#74c7ff",
+          "selection": "#2d4685"
+        },
+        "terminal": {
+          "background": "#0b1633",
+          "foreground": "#f5f7ff",
+          "cursor": "#ff80cc",
+          "cursorAccent": "#1a0918",
+          "selection": "#2d4685",
+          "black": "#162447",
+          "red": "#ff758f",
+          "green": "#6ce392",
+          "yellow": "#ffd45c",
+          "blue": "#74b9ff",
+          "magenta": "#ff80cc",
+          "cyan": "#66e0e8",
+          "white": "#e4ecff",
+          "brightBlack": "#8ea4d6",
+          "brightRed": "#ff99ad",
+          "brightGreen": "#94f0b0",
+          "brightYellow": "#ffe48a",
+          "brightBlue": "#99ccff",
+          "brightMagenta": "#ffa6dc",
+          "brightCyan": "#96f0f5",
+          "brightWhite": "#ffffff"
+        }
+      },
+      {
+        "id": "nyan-frosting",
+        "name": "Nyan Frosting",
+        "scheme": "light",
+        "colors": {
+          "bg": "#fff7fb",
+          "bgPanel": "#fdf0f7",
+          "bgElevated": "#ffffff",
+          "bgHover": "#f5e2ee",
+          "bgActive": "#ebd2e2",
+          "line": "#e5cde0",
+          "lineStrong": "#c8a5c2",
+          "fg": "#231530",
+          "fgMuted": "#4c3560",
+          "fgDim": "#654b7a",
+          "accent": "#b81d6f",
+          "accentFg": "#ffffff",
+          "accentSoft": "#f6d8e8",
+          "ok": "#167442",
+          "warn": "#8f5900",
+          "err": "#bd2438",
+          "info": "#1860a8",
+          "selection": "#efd0e6"
+        },
+        "terminal": {
+          "background": "#fff7fb",
+          "foreground": "#231530",
+          "cursor": "#b81d6f",
+          "cursorAccent": "#ffffff",
+          "selection": "#efd0e6",
+          "black": "#231530",
+          "red": "#b81d38",
+          "green": "#146e3e",
+          "yellow": "#855300",
+          "blue": "#165ca3",
+          "magenta": "#a31b6e",
+          "cyan": "#0c6c78",
+          "white": "#e8d8e6",
+          "brightBlack": "#5f4b70",
+          "brightRed": "#9e1730",
+          "brightGreen": "#0f5c33",
+          "brightYellow": "#704500",
+          "brightBlue": "#104b8a",
+          "brightMagenta": "#87145a",
+          "brightCyan": "#095863",
+          "brightWhite": "#ffffff"
+        }
+      }
+    ],
+    "commands": [
+      {
+        "id": "open-panel",
+        "title": "Open Nyan Cat",
+        "opensPanel": "nyan-cat",
+        "keybinding": "Mod+Alt+Shift+Y"
+      },
+      {
+        "id": "go-agents",
+        "title": "Nyan Cat: go to agents",
+        "runs": "page.agents"
+      }
+    ],
+    "panels": [
+      {
+        "id": "nyan-cat",
+        "title": "Nyan Cat",
+        "entry": "panel/index.html"
+      }
+    ]
+  },
+  "capabilities": [
+    "commands:run",
+    "composer:band",
+    "composer:status",
+    "notifications:show",
+    "storage:own",
+    "workspace:read"
+  ]
+}

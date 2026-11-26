@@ -1,0 +1,16 @@
+{
+  "app.ravelon.calagopus": {
+    "categories": ["game-servers"],
+    "homepage": "https://github.com/ravelon-app/ravelon-plugins/tree/main/src/calagopus"
+  },
+  "app.ravelon.checkmk": {
+    "categories": ["monitoring"],
+    "homepage": "https://github.com/ravelon-app/ravelon-plugins/tree/main/src/checkmk"
+  },
+  "app.ravelon.hello": {
+    "categories": ["examples"]
+  },
+  "app.ravelon.nyan-cat": {
+    "categories": ["fun", "themes"]
+  }
+}

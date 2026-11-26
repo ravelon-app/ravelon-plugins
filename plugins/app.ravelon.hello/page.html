@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hello</title>
+    <script>
+      // Ravelon's bridge runs before this. `init` is sent once, possibly
+      // before a deferred script subscribes, so keep it here.
+      window.helloEarly = { init: null, locale: null };
+      if (window.ravelon && window.ravelon.on) {
+        window.ravelon.on("init", (payload) => (window.helloEarly.init = payload));
+        window.ravelon.on("locale", (payload) => (window.helloEarly.locale = payload.locale));
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="page.js" defer></script>
+  </head>
+  <body>
+    <h1 data-text="title"></h1>
+    <p data-text="intro"></p>
+
+    <div class="card">
+      <dl>
+        <dt data-text="surface"></dt>
+        <dd id="surface">…</dd>
+        <dt data-text="language"></dt>
+        <dd id="language">…</dd>
+        <dt data-text="scheme"></dt>
+        <dd id="scheme">…</dd>
+        <dt data-text="bridge"></dt>
+        <dd id="bridge">…</dd>
+      </dl>
+    </div>
+
+    <div class="card">
+      <div><span data-text="clicked"></span> <span class="count" id="count">0</span></div>
+      <div class="row">
+        <button class="primary" id="click" data-text="count"></button>
+        <button id="notify" data-text="notify"></button>
+        <button id="hosts" data-text="hosts"></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div data-text="tabs"></div>
+      <ul id="tabs"><li>…</li></ul>
+    </div>
+  </body>
+</html>

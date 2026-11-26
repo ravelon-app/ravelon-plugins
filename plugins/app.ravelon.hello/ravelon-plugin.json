@@ -1,0 +1,74 @@
+{
+  "manifestVersion": 2,
+  "id": "app.ravelon.hello",
+  "name": "Hello Ravelon",
+  "version": "1.1.0",
+  "description": "An example plugin with a theme, two commands, a page and a panel that use the bridge.",
+  "author": "Ravelon",
+  "engines": {
+    "ravelon": ">=0.16.0"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "dusk",
+        "name": "Hello Dusk",
+        "scheme": "dark",
+        "colors": {
+          "bg": "#17151f",
+          "bgPanel": "#1d1a27",
+          "bgElevated": "#252132",
+          "bgHover": "#2c2839",
+          "bgActive": "#343042",
+          "line": "#2f2b3c",
+          "lineStrong": "#433d55",
+          "fg": "#ece9f5",
+          "fgMuted": "#c4bfd6",
+          "fgDim": "#a49eb9",
+          "accent": "#b7a3ff",
+          "accentFg": "#1a1330",
+          "accentSoft": "#2e2648",
+          "ok": "#8fd17a",
+          "warn": "#e6b450",
+          "err": "#ef7f8a",
+          "info": "#86b8f0",
+          "selection": "#3d3558"
+        }
+      }
+    ],
+    "commands": [
+      {
+        "id": "open-panel",
+        "title": "Open Hello panel",
+        "opensPanel": "hello",
+        "keybinding": "Mod+Alt+Shift+H"
+      },
+      {
+        "id": "go-hosts",
+        "title": "Hello: go to hosts",
+        "runs": "page.hosts"
+      }
+    ],
+    "panels": [
+      {
+        "id": "hello",
+        "title": "Hello",
+        "entry": "panel/index.html"
+      }
+    ],
+    "pages": [
+      {
+        "id": "main",
+        "title": "Hello",
+        "icon": "puzzle",
+        "entry": "page.html"
+      }
+    ]
+  },
+  "capabilities": [
+    "notifications:show",
+    "commands:run",
+    "workspace:read",
+    "storage:own"
+  ]
+}

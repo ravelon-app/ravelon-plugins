@@ -1,0 +1,17 @@
+/* Only the theme variables Ravelon puts on :root; no colours of its own. */
+body { padding: 16px; }
+h1 { margin: 0 0 4px; font-size: var(--fs-lg); font-weight: 600; }
+p { margin: 0 0 12px; color: var(--fg-muted); }
+.card { padding: 10px 12px; margin-bottom: 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-elev); }
+.row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+button {
+  padding: 5px 10px; border: 1px solid var(--line-strong); border-radius: calc(var(--radius) * 0.6);
+  background: var(--bg-hover); color: var(--fg); font: inherit; cursor: pointer;
+}
+button:hover { background: var(--bg-active); }
+button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; margin: 0; }
+dt { color: var(--fg-dim); }
+dd { margin: 0; font-family: var(--font-mono); }
+ul { margin: 6px 0 0; padding-left: 18px; color: var(--fg-muted); }
+.count { font-family: var(--font-mono); color: var(--accent); }
