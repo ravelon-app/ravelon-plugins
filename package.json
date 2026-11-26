@@ -1,0 +1,33 @@
+{
+  "name": "ravelon-plugins",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Ravelon's official plugins and the signed plugin catalog.",
+  "workspaces": [
+    "packages/*",
+    "src/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "catalog": "node scripts/catalog.mjs",
+    "sign": "node scripts/sign.mjs",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.6",
+    "@types/node": "24.19.2",
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "typescript": "5.9.3",
+    "vite": "7.3.7",
+    "vitest": "4.1.12"
+  }
+}

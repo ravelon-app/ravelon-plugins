@@ -1,0 +1,4 @@
+# Fingerprints and the signed catalog hash exact bytes: never convert line endings.
+plugins/** -text
+test/fixtures/** -text
+**/locales/*.json -text

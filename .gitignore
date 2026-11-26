@@ -1,0 +1,8 @@
+node_modules/
+catalog/
+dist/
+coverage/
+plugins/.*.building/
+*.log
+.DS_Store
+.vite/
