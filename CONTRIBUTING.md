@@ -19,3 +19,11 @@ Thanks for helping with Ravelon's official plugins.
 
 By contributing you agree that your contribution is licensed under the MIT
 license of this repository.
+
+## CI runners
+
+CI uses self-hosted Linux X64 runners. Fork pull requests target the
+`public-forks` group and need disposable workers isolated from internal
+networks and release credentials.
+Maintainers must enforce isolation and review fork workflows in GitHub
+settings. A pull request can change the workflow itself.

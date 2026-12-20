@@ -18,7 +18,7 @@ jobs:
   # Builds with the npm dependencies and checks that plugins/ is exactly the
   # build; no secret in this job.
   verify:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64]
     timeout-minutes: 15
     permissions:
       contents: read
@@ -39,7 +39,7 @@ jobs:
   # scripts use only Node's built-in modules, and nothing is installed here.
   publish:
     needs: verify
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64]
     timeout-minutes: 10
     permissions:
       contents: write
